@@ -17,3 +17,6 @@ have the names the importer reads (`color/primary`, `font/heading`,
 `size/container`, `radius/box`, ...). For other files, the full list of
 names is in antlion/silverwind-settings' README. Keep `tokens.json` committed: it's the
 record of what the site's brand came from.
+
+Which CMS block, template and class each kit component stands for (and how
+its variants map to CMS options): `docs/figma-components.md`.
